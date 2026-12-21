@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tsegasilassie’s selected projects in public health, research, software and health communication.">
+  <meta name="theme-color" content="#171914">
+  <title>Tsegasilassie | Project Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap" id="top">
+    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">T</span>Tsegasilassie</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Tsegasilassie’s portfolio</p>
+        <h1 id="hero-title">Public health,<br><em>in practice.</em></h1>
+        <p class="intro">I work on public health dashboards, research workflows, and educational media. I also build software to make information easier to find and use.</p>
+        <a class="primary-link" href="#projects">Explore projects</a>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/addis-cityscape.webp" alt="Illustrative view across the rooftops and hills of Addis Ababa at sunset" width="1050" height="1312" fetchpriority="high">
+        <figcaption>Addis Ababa, Ethiopia <span>AI-generated illustration</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="projects-title">Selected projects</h2>
+          <p>Explore the purpose, approach, and current scope of each project.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter by project area" hidden>
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button class="filter" type="button" data-filter="health" aria-pressed="false">Public health</button>
+          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button class="filter" type="button" data-filter="software" aria-pressed="false">Software</button>
+          <button class="filter" type="button" data-filter="media" aria-pressed="false">Media</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+
+        <div class="project-grid">
+          <article class="card" data-area="health software">
+            <div class="art art-dashboard" aria-hidden="true">
+              <div class="dash"><i></i><div class="dash-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="dash-side"><b></b><b></b><b></b></div></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Public health · Software</p>
+              <h3>DHIS2 performance dashboard</h3>
+              <p>Dashboard views for reviewing maternal, newborn, and child health indicators and checking monthly reporting data.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>The local preview brings together performance and data-quality views. The workflow also checks that monthly spreadsheet exports have matching CSV files for further analysis.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-area="research">
+            <div class="art art-research" aria-hidden="true">
+              <div class="paper back-paper"></div><div class="paper front-paper"><i></i><b></b><b></b><b></b><b></b></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Research</p>
+              <h3>Multi-country hypertension study</h3>
+              <p>A workflow for comparing questionnaire items and defining hypertension measures across adult health surveys.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>The work maps questions across surveys, checks response quality, and documents decisions about which measures can be compared. The project is in data preparation and validation.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-area="health">
+            <div class="art art-planning" aria-hidden="true">
+              <div class="matrix"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Public health</p>
+              <h3>Multisectoral nutrition planning</h3>
+              <p>An orientation deck and implementation tracker for coordinating nutrition work across sectors.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>The deck introduces the work to participating sectors. The tracker gives teams a shared place to record actions and follow implementation over time.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-area="media health">
+            <div class="art art-film" aria-hidden="true">
+              <div class="film"><i></i><b></b><b></b></div><div class="film film-front"><i></i><b></b><b></b></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Media · Public health</p>
+              <h3>Health education short films</h3>
+              <p>Vertical videos about essential newborn care and tuberculosis in Ethiopia.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>The projects bring together scripts, storyboards, narration, and timed motion graphics. They include a newborn-care explainer and two treatments of tuberculosis for short-form video.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-area="software">
+            <div class="art art-search" aria-hidden="true">
+              <div class="search-stack"><i></i><b></b><b></b><b></b></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Software</p>
+              <h3>Ethiojobs search tools</h3>
+              <p>An integration that lets compatible assistants search Ethiojobs and retrieve details about individual listings.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>The local server implements two Model Context Protocol tools, one for finding listings and one for looking up a specific opening. Live retrieval remains to be verified.</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" data-area="software">
+            <div class="art art-office" aria-hidden="true">
+              <div class="office"><i></i><div><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
+            </div>
+            <div class="card-content">
+              <p class="category">Software</p>
+              <h3>Workspace monitor</h3>
+              <p>A local dashboard for tracking which projects are active, under review, complete, or blocked.</p>
+              <details>
+                <summary>Project details</summary>
+                <p>Short activity updates feed a shared dashboard. The workspace lead can follow handoffs and see which projects still need attention while several workstreams run in parallel.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow">About</p><h2 id="about-title">I’m Tsegasilassie.</h2></div>
+      <div class="about-copy">
+        <p>My projects often start with a practical question. How can a team review routine health data more easily? Which survey questions can be compared across countries? How can a short video make a health topic easier to understand?</p>
+        <p>I use dashboards, documented research workflows, and video to answer those questions in forms people can use.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">T</span>Tsegasilassie</a>
+    <a class="footer-link" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
