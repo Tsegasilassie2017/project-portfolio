@@ -116,7 +116,22 @@ h2 { margin-top: .35rem; font-size: clamp(2.5rem, 4.6vw, 4.4rem); letter-spacing
 .office b { height: 1.05rem; border: 1px solid #d8cbbb; background: #929477; }
 .office b:nth-child(even) { background: #c1a590; }
 
-.about { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1rem 3rem; padding-block: clamp(3.3rem, 8vw, 7rem); }
+.research { padding-block: clamp(3.1rem, 6.2vw, 5.5rem); }
+.research-groups { display: grid; gap: clamp(2rem, 4vw, 3rem); }
+.research-group-title { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-bottom: .55rem; border-bottom: 1px solid var(--ink); font-size: clamp(1.35rem, 2.2vw, 1.75rem); letter-spacing: -.04em; line-height: 1.15; }
+.research-group-title span { color: var(--muted); font-family: var(--sans); font-size: .875rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0; }
+.research-list { list-style: none; margin: 0; padding: 0; }
+.research-item { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); gap: .35rem 1.5rem; padding-block: 1.2rem; border-bottom: 1px solid var(--rule); }
+.research-year { color: #4e5949; font-size: .9rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.65; }
+.research-body { min-width: 0; }
+.research-title { display: inline; font-family: var(--serif); font-size: clamp(1.12rem, 1.65vw, 1.32rem); line-height: 1.32; letter-spacing: -.02em; text-decoration: none; }
+a.research-title:hover { color: #75502e; text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px; }
+.research-meta { margin-top: .38rem; color: var(--muted); font-size: .92rem; line-height: 1.5; }
+.research-meta cite { color: var(--ink); font-style: italic; }
+.doi-link { color: var(--green); text-decoration: underline; text-underline-offset: .18em; text-decoration-color: #9ea391; overflow-wrap: anywhere; }
+.doi-link:hover { color: #75502e; text-decoration-color: currentColor; }
+
+.about { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1rem 3rem; padding-block: clamp(3.3rem, 8vw, 7rem); border-top: 1px solid var(--rule); }
 .about-copy { max-width: 36rem; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.2rem); }
 .about-copy p + p { margin-top: .8rem; }
 .site-footer { border-top: 1px solid var(--rule); }
@@ -139,6 +154,7 @@ h2 { margin-top: .35rem; font-size: clamp(2.5rem, 4.6vw, 4.4rem); letter-spacing
   .section-heading > p { max-width: 28rem; }
   .project-grid { grid-template-columns: 1fr; }
   .art { height: 9.4rem; }
+  .research-item { grid-template-columns: 1fr; gap: .2rem; padding-block: 1.05rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

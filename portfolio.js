@@ -23,3 +23,36 @@ filterBar.addEventListener('click', (event) => {
 });
 
 filterBar.hidden = false;
+
+const researchFilterBar = document.querySelector('.research-filter-bar');
+if (researchFilterBar) {
+  const researchButtons = [...researchFilterBar.querySelectorAll('button[data-research-filter]')];
+  const researchGroups = [...document.querySelectorAll('.research-group')];
+  const researchItems = [...document.querySelectorAll('.research-item')];
+  const researchStatus = document.querySelector('#research-filter-status');
+
+  researchFilterBar.addEventListener('click', (event) => {
+    const selected = event.target.closest('button[data-research-filter]');
+    if (!selected) return;
+
+    const kind = selected.dataset.researchFilter;
+    for (const button of researchButtons) {
+      button.setAttribute('aria-pressed', String(button === selected));
+    }
+
+    let visibleCount = 0;
+    for (const item of researchItems) {
+      item.hidden = kind !== 'all' && item.dataset.kind !== kind;
+      if (!item.hidden) visibleCount += 1;
+    }
+
+    for (const group of researchGroups) {
+      group.hidden = !group.querySelector('.research-item:not([hidden])');
+    }
+
+    const noun = visibleCount === 1 ? 'research work' : 'research works';
+    researchStatus.textContent = `${visibleCount} ${noun} shown.`;
+  });
+
+  researchFilterBar.hidden = false;
+}
