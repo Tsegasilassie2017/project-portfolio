@@ -1,58 +1,90 @@
-const filterBar = document.querySelector('.filter-bar');
-const filterButtons = [...filterBar.querySelectorAll('button')];
-const cards = [...document.querySelectorAll('.project-grid article')];
+const toolbar = document.querySelector('.toolbar');
+const searchInput = document.querySelector('#search-input');
+const typeFilter = document.querySelector('#type-filter');
+const yearFilter = document.querySelector('#year-filter');
+const tabButtons = [...document.querySelectorAll('.tab-btn[data-tab]')];
+const items = [...document.querySelectorAll('[data-item]')];
+const dashboardSection = document.querySelector('#projects');
+const researchSection = document.querySelector('#research');
+const researchCount = document.querySelector('#research-count');
+const emptyState = document.querySelector('#empty-state');
 const filterStatus = document.querySelector('#filter-status');
 
-filterBar.addEventListener('click', (event) => {
-  const selected = event.target.closest('button[data-filter]');
-  if (!selected) return;
+let activeTab = 'all';
 
-  const area = selected.dataset.filter;
-  for (const button of filterButtons) {
-    button.setAttribute('aria-pressed', String(button === selected));
+function applyFilters() {
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+  const selectedType = typeFilter ? typeFilter.value : 'all';
+  const selectedYear = yearFilter ? yearFilter.value : 'all';
+
+  let visibleResearch = 0;
+  let visibleDashboard = 0;
+
+  for (const item of items) {
+    const itemType = item.dataset.type;
+    const itemYear = item.dataset.year;
+    const itemText = (item.dataset.text || item.textContent).toLowerCase();
+
+    const matchesTab =
+      activeTab === 'all' ||
+      (activeTab === 'dashboard' && itemType === 'dashboard') ||
+      (activeTab === 'research' && itemType !== 'dashboard');
+
+    const matchesType = selectedType === 'all' || itemType === selectedType;
+    const matchesYear = selectedYear === 'all' || itemYear === selectedYear;
+    const matchesQuery = !query || itemText.includes(query);
+
+    const visible = matchesTab && matchesType && matchesYear && matchesQuery;
+    item.hidden = !visible;
+
+    if (visible) {
+      if (itemType === 'dashboard') visibleDashboard += 1;
+      else visibleResearch += 1;
+    }
   }
 
-  let visibleCount = 0;
-  for (const card of cards) {
-    card.hidden = area !== 'all' && !card.dataset.area.split(' ').includes(area);
-    if (!card.hidden) visibleCount += 1;
+  if (dashboardSection) {
+    dashboardSection.hidden = visibleDashboard === 0;
   }
 
-  const noun = visibleCount === 1 ? 'project' : 'projects';
-  filterStatus.textContent = `${visibleCount} ${noun} shown.`;
-});
+  if (researchSection) {
+    const hideResearchForTab = activeTab === 'dashboard' && selectedType === 'all';
+    researchSection.hidden = hideResearchForTab || (visibleResearch === 0 && activeTab !== 'research' && selectedType === 'dashboard');
+  }
 
-filterBar.hidden = false;
+  if (researchCount) {
+    const noun = visibleResearch === 1 ? 'work' : 'works';
+    researchCount.textContent = `${visibleResearch} ${noun}`;
+  }
 
-const researchFilterBar = document.querySelector('.research-filter-bar');
-if (researchFilterBar) {
-  const researchButtons = [...researchFilterBar.querySelectorAll('button[data-research-filter]')];
-  const researchGroups = [...document.querySelectorAll('.research-group')];
-  const researchItems = [...document.querySelectorAll('.research-item')];
-  const researchStatus = document.querySelector('#research-filter-status');
+  if (emptyState) {
+    emptyState.hidden = visibleResearch > 0 || visibleDashboard > 0;
+  }
 
-  researchFilterBar.addEventListener('click', (event) => {
-    const selected = event.target.closest('button[data-research-filter]');
-    if (!selected) return;
-
-    const kind = selected.dataset.researchFilter;
-    for (const button of researchButtons) {
-      button.setAttribute('aria-pressed', String(button === selected));
-    }
-
-    let visibleCount = 0;
-    for (const item of researchItems) {
-      item.hidden = kind !== 'all' && item.dataset.kind !== kind;
-      if (!item.hidden) visibleCount += 1;
-    }
-
-    for (const group of researchGroups) {
-      group.hidden = !group.querySelector('.research-item:not([hidden])');
-    }
-
-    const noun = visibleCount === 1 ? 'research work' : 'research works';
-    researchStatus.textContent = `${visibleCount} ${noun} shown.`;
-  });
-
-  researchFilterBar.hidden = false;
+  if (filterStatus) {
+    const total = visibleDashboard + visibleResearch;
+    filterStatus.textContent = `${total} ${total === 1 ? 'item' : 'items'} shown.`;
+  }
 }
+
+for (const btn of tabButtons) {
+  btn.addEventListener('click', () => {
+    activeTab = btn.dataset.tab;
+    for (const other of tabButtons) {
+      const pressed = other === btn;
+      other.classList.toggle('is-active', pressed);
+      other.setAttribute('aria-pressed', String(pressed));
+    }
+    if (typeFilter) typeFilter.value = 'all';
+    applyFilters();
+  });
+}
+
+if (toolbar) {
+  toolbar.hidden = false;
+  searchInput.addEventListener('input', applyFilters);
+  typeFilter.addEventListener('change', applyFilters);
+  yearFilter.addEventListener('change', applyFilters);
+}
+
+applyFilters();

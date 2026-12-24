@@ -3,252 +3,239 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Tsegasilassie’s selected projects and research works in public health, epidemiology, software and health communication.">
-  <meta name="theme-color" content="#171914">
-  <title>Tsegasilassie | Project Portfolio</title>
+  <meta name="description" content="Tsegasilassie’s portfolio featuring the DHIS2 RMNCHYN+ performance dashboard and published public health research.">
+  <meta name="theme-color" content="#1d3549">
+  <title>Tsegasilassie | Portfolio</title>
   <link rel="stylesheet" href="styles.css">
   <script src="portfolio.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap" id="top">
-    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">T</span>Tsegasilassie</a>
-    <nav aria-label="Main navigation">
-      <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#about">About</a>
-    </nav>
+
+  <header class="banner" id="top">
+    <div class="banner-inner wrap">
+      <div class="banner-brand">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span class="brand-label">PORTFOLIO</span>
+      </div>
+
+      <div class="hero-profile">
+        <div class="avatar" aria-hidden="true">TG</div>
+        <h1>Tsegasilassie Gebremariam</h1>
+        <p class="hero-bio">
+          Addis Ababa-based public health officer and epidemiologist building DHIS2 performance dashboards and applied health research.
+          <a href="#about">Read more</a>
+        </p>
+
+        <div class="social-row" aria-label="Profile links">
+          <a class="social-btn" href="https://et.linkedin.com/in/tsegasilassie-gebremariam-722575325" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/></svg>
+          </a>
+          <a class="social-btn" href="https://github.com/Tsegasilassie2017" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23C2 16.75 4.87 20.58 8.84 21.93C9.34 22.02 9.52 21.71 9.52 21.44C9.52 21.2 9.51 20.56 9.51 19.72C6.73 20.34 6.14 18.35 6.14 18.35C5.68 17.17 5.03 16.86 5.03 16.86C4.12 16.23 5.1 16.24 5.1 16.24C6.1 16.31 6.63 17.3 6.63 17.3C7.52 18.86 8.97 18.41 9.54 18.15C9.63 17.49 9.89 17.04 10.17 16.79C7.95 16.53 5.62 15.65 5.62 11.73C5.62 10.61 6.01 9.7 6.65 8.98C6.55 8.72 6.2 7.68 6.75 6.27C6.75 6.27 7.59 5.99 9.5 7.31C10.3 7.08 11.15 6.97 12 6.97C12.85 6.97 13.7 7.08 14.5 7.31C16.41 5.99 17.25 6.27 17.25 6.27C17.8 7.68 17.45 8.72 17.35 8.98C17.99 9.7 18.38 10.61 18.38 11.73C18.38 15.66 16.04 16.53 13.81 16.78C14.17 17.1 14.49 17.72 14.49 18.68C14.49 20.06 14.48 21.17 14.48 21.44C14.48 21.71 14.66 22.03 15.17 21.93C19.14 20.58 22 16.75 22 12.23C22 6.58 17.52 2 12 2Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="banner-tabs" aria-label="Portfolio sections">
+        <button class="tab-btn is-active" type="button" data-tab="all" aria-pressed="true">All Content</button>
+        <button class="tab-btn" type="button" data-tab="dashboard" aria-pressed="false">DHIS2 Dashboard</button>
+        <button class="tab-btn" type="button" data-tab="research" aria-pressed="false">Research Works</button>
+      </nav>
+    </div>
   </header>
 
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Tsegasilassie’s portfolio</p>
-        <h1 id="hero-title">Public health,<br><em>in practice.</em></h1>
-        <p class="intro">I work on public health dashboards, research workflows, and educational media. I also build software to make information easier to find and use.</p>
-        <a class="primary-link" href="#projects">Explore projects</a>
+  <main id="main" class="sheet-wrap wrap">
+    <div class="sheet">
+      <div class="toolbar" role="search" aria-label="Filter portfolio items" hidden>
+        <label class="search-pill">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search-input" type="search" placeholder="Search all content" aria-label="Search all content">
+        </label>
+
+        <label class="select-pill">
+          <span class="sr-only">Filter by type</span>
+          <select id="type-filter" aria-label="Filter by type">
+            <option value="all">All Content Types</option>
+            <option value="dashboard">DHIS2 Dashboard</option>
+            <option value="article">Journal Articles</option>
+            <option value="preprint">Preprints</option>
+            <option value="thesis">Thesis</option>
+          </select>
+        </label>
+
+        <label class="select-pill">
+          <span class="sr-only">Filter by year</span>
+          <select id="year-filter" aria-label="Filter by year">
+            <option value="all">All Time</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+          </select>
+        </label>
       </div>
-      <figure class="hero-figure">
-        <img src="assets/addis-cityscape.webp" alt="Illustrative view across the rooftops and hills of Addis Ababa at sunset" width="1050" height="1312" fetchpriority="high">
-        <figcaption>Addis Ababa, Ethiopia <span>AI-generated illustration</span></figcaption>
-      </figure>
-    </section>
+      <p class="sr-only" id="filter-status" role="status"></p>
 
-    <section class="projects" id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <div class="section-heading">
-          <h2 id="projects-title">Selected projects</h2>
-          <p>Explore the purpose, approach, and current scope of each project.</p>
+      <section class="content-section" id="projects" aria-labelledby="projects-title" data-section="dashboard">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Featured platform</p>
+            <h2 id="projects-title">DHIS2 Performance Dashboard</h2>
+          </div>
+          <a class="live-btn" href="https://addis-rmnchyn-dashboard.addis-ababa-health.workers.dev/" target="_blank" rel="noopener noreferrer">
+            Open live dashboard
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 13L15 5M15 5H9M15 5V11"/></svg>
+          </a>
         </div>
-        <div class="filter-bar" role="group" aria-label="Filter by project area" hidden>
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
-          <button class="filter" type="button" data-filter="health" aria-pressed="false">Public health</button>
-          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
-          <button class="filter" type="button" data-filter="software" aria-pressed="false">Software</button>
-          <button class="filter" type="button" data-filter="media" aria-pressed="false">Media</button>
-        </div>
-        <p class="sr-only" id="filter-status" role="status"></p>
 
-        <div class="project-grid">
-          <article class="card" data-area="health software">
-            <div class="art art-dashboard" aria-hidden="true">
-              <div class="dash"><i></i><div class="dash-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="dash-side"><b></b><b></b><b></b></div></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Public health · Software</p>
-              <h3>DHIS2 performance dashboard</h3>
-              <p>Dashboard views for reviewing maternal, newborn, and child health indicators and checking monthly reporting data.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>The local preview brings together performance and data-quality views. The workflow also checks that monthly spreadsheet exports have matching CSV files for further analysis.</p>
-              </details>
+        <p class="section-desc">
+          Online Ethiopia RMNCHYN+ reporting dashboard for reviewing aggregate DHIS2 performance indicators, data-quality checks, facility comparisons, and spatial facility maps across authorised reporting units. Sign-in requires an authorised DHIS2 account or personal access token.
+        </p>
+
+        <div class="media-grid">
+          <article class="media-card media-card-lead" data-item data-type="dashboard" data-year="2026" data-text="DHIS2 performance dashboard RMNCHYN+ Addis Ababa Lemi Kura Subcity vaccination KPI summary monthly trend facility comparison scorecard">
+            <a class="card-thumb" href="https://addis-rmnchyn-dashboard.addis-ababa-health.workers.dev/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/preview-performance.png" alt="DHIS2 performance dashboard showing Vaccination KPIs, monthly trend chart, facility comparison bars, and facility scorecard for Lemi Kura Subcity" width="1280" height="900">
+            </a>
+            <div class="card-body">
+              <div class="card-meta"><span>Performance View</span><span>2026</span></div>
+              <h3><a href="https://addis-rmnchyn-dashboard.addis-ababa-health.workers.dev/" target="_blank" rel="noopener noreferrer">KPI Summary, Monthly Trend &amp; Facility Scorecard</a></h3>
+              <p>Tracks service volumes, month-over-month changes, facility rankings, and CSV-exportable scorecards across maternal, newborn, child health, vaccination, and nutrition themes.</p>
             </div>
           </article>
 
-          <article class="card" data-area="research">
-            <div class="art art-research" aria-hidden="true">
-              <div class="paper back-paper"></div><div class="paper front-paper"><i></i><b></b><b></b><b></b><b></b></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Research</p>
-              <h3>Multi-country hypertension study</h3>
-              <p>A workflow for comparing questionnaire items and defining hypertension measures across adult health surveys.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>The work maps questions across surveys, checks response quality, and documents decisions about which measures can be compared. The project is in data preparation and validation.</p>
-              </details>
+          <article class="media-card" data-item data-type="dashboard" data-year="2026" data-text="DHIS2 data quality view Penta-3 Rota-3 IPV-1 PCV-3 third-dose series snapshot gaps consistency checks">
+            <a class="card-thumb" href="https://addis-rmnchyn-dashboard.addis-ababa-health.workers.dev/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/preview-data-quality.png" alt="DHIS2 data quality view comparing Penta-3, Rota-3, IPV-1, and PCV-3 vaccination series with snapshot gap checks" width="1280" height="900" loading="lazy">
+            </a>
+            <div class="card-body">
+              <div class="card-meta"><span>Data Quality View</span><span>2026</span></div>
+              <h3>Multi-Series Consistency &amp; Snapshot Gaps</h3>
+              <p>Compares related indicators side by side (such as Penta-3, Rota-3, IPV-1, and PCV-3) to surface reporting discrepancies and missing facility submissions.</p>
             </div>
           </article>
 
-          <article class="card" data-area="health">
-            <div class="art art-planning" aria-hidden="true">
-              <div class="matrix"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Public health</p>
-              <h3>Multisectoral nutrition planning</h3>
-              <p>An orientation deck and implementation tracker for coordinating nutrition work across sectors.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>The deck introduces the work to participating sectors. The tracker gives teams a shared place to record actions and follow implementation over time.</p>
-              </details>
-            </div>
-          </article>
-
-          <article class="card" data-area="media health">
-            <div class="art art-film" aria-hidden="true">
-              <div class="film"><i></i><b></b><b></b></div><div class="film film-front"><i></i><b></b><b></b></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Media · Public health</p>
-              <h3>Health education short films</h3>
-              <p>Vertical videos about essential newborn care and tuberculosis in Ethiopia.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>The projects bring together scripts, storyboards, narration, and timed motion graphics. They include a newborn-care explainer and two treatments of tuberculosis for short-form video.</p>
-              </details>
-            </div>
-          </article>
-
-          <article class="card" data-area="software">
-            <div class="art art-search" aria-hidden="true">
-              <div class="search-stack"><i></i><b></b><b></b><b></b></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Software</p>
-              <h3>Ethiojobs search tools</h3>
-              <p>An integration that lets compatible assistants search Ethiojobs and retrieve details about individual listings.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>The local server implements two Model Context Protocol tools, one for finding listings and one for looking up a specific opening. Live retrieval remains to be verified.</p>
-              </details>
-            </div>
-          </article>
-
-          <article class="card" data-area="software">
-            <div class="art art-office" aria-hidden="true">
-              <div class="office"><i></i><div><b></b><b></b><b></b><b></b><b></b><b></b></div></div>
-            </div>
-            <div class="card-content">
-              <p class="category">Software</p>
-              <h3>Workspace monitor</h3>
-              <p>A local dashboard for tracking which projects are active, under review, complete, or blocked.</p>
-              <details>
-                <summary>Project details</summary>
-                <p>Short activity updates feed a shared dashboard. The workspace lead can follow handoffs and see which projects still need attention while several workstreams run in parallel.</p>
-              </details>
+          <article class="media-card" data-item data-type="dashboard" data-year="2026" data-text="DHIS2 facility map spatial reporting health centers Lemi Kura Subcity coordinates">
+            <a class="card-thumb" href="https://addis-rmnchyn-dashboard.addis-ababa-health.workers.dev/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/preview-map.png" alt="DHIS2 facility map plotting reporting health facilities with indicator values for Lemi Kura Subcity" width="1280" height="580" loading="lazy">
+            </a>
+            <div class="card-body">
+              <div class="card-meta"><span>Spatial View</span><span>2026</span></div>
+              <h3>Interactive Facility Map</h3>
+              <p>Maps reporting health facilities by indicator volume with quick drill-down to facility-level values and geographic coverage.</p>
             </div>
           </article>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="research wrap" id="research" aria-labelledby="research-title">
-      <div class="section-heading">
+      <section class="content-section" id="research" aria-labelledby="research-title" data-section="research">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">Publications &amp; thesis</p>
+            <h2 id="research-title">Research Works</h2>
+          </div>
+          <span class="count-badge" id="research-count">8 works</span>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card" data-item data-type="article" data-year="2026" data-text="Transparent machine learning-based classification of cholesterol levels using random forest and ELI5 explainability Discover Artificial Intelligence 2026 journal article">
+            <div class="card-meta">
+              <span class="type-pill">Journal article</span>
+              <span>2026</span>
+            </div>
+            <h3><a href="https://doi.org/10.1007/s44163-026-00974-1" target="_blank" rel="noopener noreferrer">Transparent machine learning-based classification of cholesterol levels using random forest and ELI5 explainability</a></h3>
+            <p class="work-venue"><cite>Discover Artificial Intelligence</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.1007/s44163-026-00974-1" target="_blank" rel="noopener noreferrer">doi:10.1007/s44163-026-00974-1</a>
+          </article>
+
+          <article class="work-card" data-item data-type="article" data-year="2026" data-text="Machine learning-based classification of diabetes mellitus using sociodemographic behavioral and clinical predictor Scientific Reports 2026 journal article">
+            <div class="card-meta">
+              <span class="type-pill">Journal article</span>
+              <span>2026</span>
+            </div>
+            <h3><a href="https://doi.org/10.1038/s41598-026-64743-x" target="_blank" rel="noopener noreferrer">Machine learning-based classification of diabetes mellitus using sociodemographic, behavioral, and clinical predictor</a></h3>
+            <p class="work-venue"><cite>Scientific Reports</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.1038/s41598-026-64743-x" target="_blank" rel="noopener noreferrer">doi:10.1038/s41598-026-64743-x</a>
+          </article>
+
+          <article class="work-card" data-item data-type="article" data-year="2025" data-text="Geographically weighted regression analysis of incomplete basic childhood vaccination in Sub-Saharan Africa Evidence from DHS 2019-2024 PLOS ONE 2025 journal article">
+            <div class="card-meta">
+              <span class="type-pill">Journal article</span>
+              <span>2025</span>
+            </div>
+            <h3><a href="https://doi.org/10.1371/journal.pone.0336498" target="_blank" rel="noopener noreferrer">Geographically weighted regression analysis of incomplete basic childhood vaccination in Sub-Saharan Africa: Evidence from DHS, 2019–2024</a></h3>
+            <p class="work-venue"><cite>PLOS ONE</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.1371/journal.pone.0336498" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pone.0336498</a>
+          </article>
+
+          <article class="work-card" data-item data-type="article" data-year="2025" data-text="Forecasting tuberculosis in Ethiopia using deep learning progress toward sustainable development goal evidence from global burden of disease 1990-2021 BMC Infectious Diseases 2025 journal article">
+            <div class="card-meta">
+              <span class="type-pill">Journal article</span>
+              <span>2025</span>
+            </div>
+            <h3><a href="https://doi.org/10.1186/s12879-025-11228-3" target="_blank" rel="noopener noreferrer">Forecasting tuberculosis in Ethiopia using deep learning: progress toward sustainable development goal evidence from global burden of disease 1990–2021</a></h3>
+            <p class="work-venue"><cite>BMC Infectious Diseases</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.1186/s12879-025-11228-3" target="_blank" rel="noopener noreferrer">doi:10.1186/s12879-025-11228-3</a>
+          </article>
+
+          <article class="work-card" data-item data-type="article" data-year="2025" data-text="Cervical cancer screening uptake and its associated factor in Sub-Saharan Africa a machine learning approach BMC Medical Informatics and Decision Making 2025 journal article">
+            <div class="card-meta">
+              <span class="type-pill">Journal article</span>
+              <span>2025</span>
+            </div>
+            <h3><a href="https://doi.org/10.1186/s12911-025-03039-y" target="_blank" rel="noopener noreferrer">Cervical cancer screening uptake and its associated factor in Sub-Saharan Africa: a machine learning approach</a></h3>
+            <p class="work-venue"><cite>BMC Medical Informatics and Decision Making</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.1186/s12911-025-03039-y" target="_blank" rel="noopener noreferrer">doi:10.1186/s12911-025-03039-y</a>
+          </article>
+
+          <article class="work-card" data-item data-type="preprint" data-year="2025" data-text="Full dose of Hepatitis B vaccination and its associated factors among Healthcare workers in Sub-Saharan African countries A Systematic review and Meta-analysis Research Square 2025 preprint">
+            <div class="card-meta">
+              <span class="type-pill type-preprint">Preprint</span>
+              <span>2025</span>
+            </div>
+            <h3><a href="https://doi.org/10.21203/rs.3.rs-7667813/v1" target="_blank" rel="noopener noreferrer">Full dose of Hepatitis B vaccination and its associated factors among Healthcare workers in Sub-Saharan African countries: A Systematic review and Meta-analysis</a></h3>
+            <p class="work-venue"><cite>Research Square</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.21203/rs.3.rs-7667813/v1" target="_blank" rel="noopener noreferrer">doi:10.21203/rs.3.rs-7667813/v1</a>
+          </article>
+
+          <article class="work-card" data-item data-type="preprint" data-year="2025" data-text="Application of the XGBoost Algorithm to Predict Insecticide-Treated Net Use and Identify Its Determinants Among Pregnant Women in 27 Sub-Saharan African Countries Analysis of DHS Data 2016-2024 Research Square 2025 preprint">
+            <div class="card-meta">
+              <span class="type-pill type-preprint">Preprint</span>
+              <span>2025</span>
+            </div>
+            <h3><a href="https://doi.org/10.21203/rs.3.rs-6274605/v1" target="_blank" rel="noopener noreferrer">Application of the XGBoost Algorithm to Predict Insecticide-Treated Net Use and Identify Its Determinants Among Pregnant Women in 27 Sub-Saharan African Countries: Analysis of DHS Data (2016–2024)</a></h3>
+            <p class="work-venue"><cite>Research Square</cite></p>
+            <a class="doi-chip" href="https://doi.org/10.21203/rs.3.rs-6274605/v1" target="_blank" rel="noopener noreferrer">doi:10.21203/rs.3.rs-6274605/v1</a>
+          </article>
+
+          <article class="work-card" data-item data-type="thesis" data-year="2025" data-text="Machine-learning prediction of hypertension and associated factors among adults in sub-Saharan Africa Debre Berhan University MPH Epidemiology thesis 2025">
+            <div class="card-meta">
+              <span class="type-pill type-thesis">MPH Thesis</span>
+              <span>2025</span>
+            </div>
+            <h3>Machine-learning prediction of hypertension and associated factors among adults in sub-Saharan Africa</h3>
+            <p class="work-venue"><cite>Debre Berhan University</cite> — MPH in Epidemiology</p>
+          </article>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>No matching items found. Try clearing the search or filter.</p>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
         <div>
-          <p class="eyebrow">Publications &amp; thesis</p>
-          <h2 id="research-title">Research works</h2>
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">Tsegasilassie Gebremariam Abate</h2>
         </div>
-        <p>Peer-reviewed journal articles, preprints, and graduate thesis work in epidemiology, machine learning, and public health.</p>
-      </div>
-
-      <div class="filter-bar research-filter-bar" role="group" aria-label="Filter research works by type" hidden>
-        <button class="filter" type="button" data-research-filter="all" aria-pressed="true">All works</button>
-        <button class="filter" type="button" data-research-filter="article" aria-pressed="false">Journal articles</button>
-        <button class="filter" type="button" data-research-filter="preprint" aria-pressed="false">Preprints</button>
-        <button class="filter" type="button" data-research-filter="thesis" aria-pressed="false">Thesis</button>
-      </div>
-      <p class="sr-only" id="research-filter-status" role="status"></p>
-
-      <div class="research-groups">
-        <div class="research-group" data-group="article">
-          <h3 class="research-group-title">Journal articles <span>5</span></h3>
-          <ol class="research-list">
-            <li class="research-item" data-kind="article">
-              <span class="research-year">2026</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.1007/s44163-026-00974-1" target="_blank" rel="noopener noreferrer">Transparent machine learning-based classification of cholesterol levels using random forest and ELI5 explainability</a>
-                <p class="research-meta"><cite>Discover Artificial Intelligence</cite> <span aria-hidden="true">·</span> <span>Journal article</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.1007/s44163-026-00974-1" target="_blank" rel="noopener noreferrer">doi:10.1007/s44163-026-00974-1</a></p>
-              </div>
-            </li>
-            <li class="research-item" data-kind="article">
-              <span class="research-year">2026</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.1038/s41598-026-64743-x" target="_blank" rel="noopener noreferrer">Machine learning-based classification of diabetes mellitus using sociodemographic, behavioral, and clinical predictor</a>
-                <p class="research-meta"><cite>Scientific Reports</cite> <span aria-hidden="true">·</span> <span>Journal article</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.1038/s41598-026-64743-x" target="_blank" rel="noopener noreferrer">doi:10.1038/s41598-026-64743-x</a></p>
-              </div>
-            </li>
-            <li class="research-item" data-kind="article">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.1371/journal.pone.0336498" target="_blank" rel="noopener noreferrer">Geographically weighted regression analysis of incomplete basic childhood vaccination in Sub-Saharan Africa: Evidence from DHS, 2019–2024</a>
-                <p class="research-meta"><cite>PLOS ONE</cite> <span aria-hidden="true">·</span> <span>Journal article</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.1371/journal.pone.0336498" target="_blank" rel="noopener noreferrer">doi:10.1371/journal.pone.0336498</a></p>
-              </div>
-            </li>
-            <li class="research-item" data-kind="article">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.1186/s12879-025-11228-3" target="_blank" rel="noopener noreferrer">Forecasting tuberculosis in Ethiopia using deep learning: progress toward sustainable development goal evidence from global burden of disease 1990–2021</a>
-                <p class="research-meta"><cite>BMC Infectious Diseases</cite> <span aria-hidden="true">·</span> <span>Journal article</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.1186/s12879-025-11228-3" target="_blank" rel="noopener noreferrer">doi:10.1186/s12879-025-11228-3</a></p>
-              </div>
-            </li>
-            <li class="research-item" data-kind="article">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.1186/s12911-025-03039-y" target="_blank" rel="noopener noreferrer">Cervical cancer screening uptake and its associated factor in Sub-Saharan Africa: a machine learning approach</a>
-                <p class="research-meta"><cite>BMC Medical Informatics and Decision Making</cite> <span aria-hidden="true">·</span> <span>Journal article</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.1186/s12911-025-03039-y" target="_blank" rel="noopener noreferrer">doi:10.1186/s12911-025-03039-y</a></p>
-              </div>
-            </li>
-          </ol>
+        <div class="about-copy">
+          <p>I am a Public Health Officer with an MPH in Epidemiology based in Addis Ababa, Ethiopia. My work focuses on maternal, newborn, child health, nutrition, and immunization monitoring using DHIS2, alongside applied epidemiological and machine-learning research.</p>
+          <p>I build practical tools that help health teams review routine data clearly and translate survey and surveillance datasets into actionable evidence.</p>
         </div>
-
-        <div class="research-group" data-group="preprint">
-          <h3 class="research-group-title">Preprints <span>2</span></h3>
-          <ol class="research-list">
-            <li class="research-item" data-kind="preprint">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.21203/rs.3.rs-7667813/v1" target="_blank" rel="noopener noreferrer">Full dose of Hepatitis B vaccination and its associated factors among Healthcare workers in Sub-Saharan African countries: A Systematic review and Meta-analysis</a>
-                <p class="research-meta"><cite>Research Square</cite> <span aria-hidden="true">·</span> <span>Preprint</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.21203/rs.3.rs-7667813/v1" target="_blank" rel="noopener noreferrer">doi:10.21203/rs.3.rs-7667813/v1</a></p>
-              </div>
-            </li>
-            <li class="research-item" data-kind="preprint">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <a class="research-title" href="https://doi.org/10.21203/rs.3.rs-6274605/v1" target="_blank" rel="noopener noreferrer">Application of the XGBoost Algorithm to Predict Insecticide-Treated Net Use and Identify Its Determinants Among Pregnant Women in 27 Sub-Saharan African Countries: Analysis of DHS Data (2016–2024)</a>
-                <p class="research-meta"><cite>Research Square</cite> <span aria-hidden="true">·</span> <span>Preprint</span> <span aria-hidden="true">·</span> <a class="doi-link" href="https://doi.org/10.21203/rs.3.rs-6274605/v1" target="_blank" rel="noopener noreferrer">doi:10.21203/rs.3.rs-6274605/v1</a></p>
-              </div>
-            </li>
-          </ol>
-        </div>
-
-        <div class="research-group" data-group="thesis">
-          <h3 class="research-group-title">Thesis <span>1</span></h3>
-          <ol class="research-list">
-            <li class="research-item" data-kind="thesis">
-              <span class="research-year">2025</span>
-              <div class="research-body">
-                <p class="research-title">Machine-learning prediction of hypertension and associated factors among adults in sub-Saharan Africa</p>
-                <p class="research-meta"><cite>Debre Berhan University</cite> <span aria-hidden="true">·</span> <span>MPH in Epidemiology thesis</span></p>
-              </div>
-            </li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section class="about wrap" id="about" aria-labelledby="about-title">
-      <div><p class="eyebrow">About</p><h2 id="about-title">I’m Tsegasilassie.</h2></div>
-      <div class="about-copy">
-        <p>My projects often start with a practical question. How can a team review routine health data more easily? Which survey questions can be compared across countries? How can a short video make a health topic easier to understand?</p>
-        <p>I use dashboards, documented research workflows, and video to answer those questions in forms people can use.</p>
-      </div>
-    </section>
+      </section>
+    </div>
   </main>
 
   <footer class="site-footer wrap">
-    <a class="signature" href="#top"><span class="monogram" aria-hidden="true">T</span>Tsegasilassie</a>
-    <a class="footer-link" href="#top">Back to top</a>
+    <span>Tsegasilassie Gebremariam Abate</span>
+    <a href="#top">Back to top</a>
   </footer>
 </body>
 </html>
