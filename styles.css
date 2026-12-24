@@ -97,18 +97,15 @@ h1, h2, h3, p, figure { margin: 0; }
   margin: 1.25rem auto 2.2rem;
 }
 .avatar {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 5.5rem;
   height: 5.5rem;
   margin: 0 auto 1.1rem;
   border-radius: 50%;
   border: 3px solid rgba(255, 255, 255, .92);
-  background: linear-gradient(145deg, #3b607d, #1c354a);
-  color: #ffffff;
-  font-size: 1.65rem;
-  font-weight: 700;
-  letter-spacing: .04em;
+  background: #e5e9f0;
+  object-fit: cover;
+  object-position: center;
   box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
 }
 .hero-profile h1 {
@@ -128,6 +125,7 @@ h1, h2, h3, p, figure { margin: 0; }
   text-decoration: underline;
   text-underline-offset: .2em;
   font-weight: 600;
+  white-space: nowrap;
 }
 
 .social-row {
@@ -151,12 +149,17 @@ h1, h2, h3, p, figure { margin: 0; }
 
 .banner-tabs {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 1.6rem;
   padding-inline: 1.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
+.banner-tabs::-webkit-scrollbar { display: none; }
 .tab-btn {
   position: relative;
+  flex-shrink: 0;
+  white-space: nowrap;
   padding: .65rem .1rem .95rem;
   border: 0;
   background: transparent;
@@ -435,8 +438,24 @@ h1, h2, h3, p, figure { margin: 0; }
 
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 1.5rem); }
-  .banner-tabs { padding-inline: .5rem; gap: 1.1rem; }
+  .banner { padding-bottom: 2.1rem; }
+  .banner-inner { padding-top: 1.1rem; }
+  .hero-profile { margin: .85rem auto 1.45rem; }
+  .avatar { width: 4.5rem; height: 4.5rem; margin-bottom: .85rem; font-size: 1.35rem; }
+  .hero-profile h1 { font-size: 1.65rem; }
+  .hero-bio { font-size: .94rem; }
+  .banner-tabs { padding-inline: .75rem; gap: 1.1rem; }
+  .tab-btn { font-size: .86rem; padding: .55rem .05rem .8rem; }
+  .sheet-wrap { margin-top: -2.1rem; padding-bottom: 2rem; }
+  .sheet { padding: 1.1rem; border-radius: .65rem; }
   .toolbar, .media-grid, .work-grid { grid-template-columns: 1fr; }
+  .toolbar { gap: .65rem; padding-bottom: 1.2rem; }
+  .content-section { padding-top: 1.45rem; }
+  .content-section + .content-section { margin-top: 1.75rem; padding-top: 1.6rem; }
+  .live-btn { width: 100%; justify-content: center; }
+  .card-body { padding: .9rem 1rem 1rem; }
+  .work-card { padding: .95rem 1rem; }
+  .site-footer { flex-direction: column; align-items: flex-start; gap: .4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
