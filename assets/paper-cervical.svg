@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7f8fb"/>
+      <stop offset="1" stop-color="#eef2f6"/>
+    </linearGradient>
+    <linearGradient id="roc" x1="420" y1="350" x2="710" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2b8a88"/>
+      <stop offset="1" stop-color="#2f6fed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M60 90H740M60 180H740M60 270H740M60 360H740"/>
+    <path d="M160 50V400M320 50V400M480 50V400M640 50V400"/>
+  </g>
+  <!-- Preventive screening shield & ribbon motif -->
+  <g transform="translate(88, 95)">
+    <rect width="230" height="260" rx="20" fill="#1e3346"/>
+    <path d="M115 48 L175 74 V134 C175 176 149 204 115 218 C81 204 55 176 55 134 V74 L115 48 Z" fill="#284760" stroke="#63b3ed" stroke-width="2"/>
+    <path d="M115 96 C98 96 88 112 96 128 L134 176 M115 96 C132 96 142 112 134 128 L96 176" stroke="#f28b82" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="115" cy="112" r="10" fill="#1e3346" stroke="#f28b82" stroke-width="4"/>
+  </g>
+  <!-- Neural / ML classification nodes -->
+  <g stroke="#94a3b8" stroke-width="1.8">
+    <path d="M350 140 L430 105 M350 140 L430 205 M350 225 L430 105 M350 225 L430 205 M350 225 L430 305 M350 310 L430 205 M350 310 L430 305"/>
+  </g>
+  <g>
+    <circle cx="350" cy="140" r="10" fill="#1e3346"/>
+    <circle cx="350" cy="225" r="10" fill="#2b8a88"/>
+    <circle cx="350" cy="310" r="10" fill="#e07a5f"/>
+    <circle cx="430" cy="105" r="9" fill="#2f6fed"/>
+    <circle cx="430" cy="205" r="9" fill="#2f6fed"/>
+    <circle cx="430" cy="305" r="9" fill="#2f6fed"/>
+  </g>
+  <!-- ROC curve panel -->
+  <g transform="translate(470, 80)">
+    <rect width="260" height="290" rx="14" fill="#ffffff" stroke="#d5dde8" stroke-width="1.5"/>
+    <line x1="34" y1="250" x2="230" y2="250" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="34" y1="250" x2="34" y2="42" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="34" y1="250" x2="226" y2="48" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M34 250 C48 110, 96 60, 226 48 L226 250 Z" fill="#2f6fed" fill-opacity="0.1"/>
+    <path d="M34 250 C48 110, 96 60, 226 48" stroke="url(#roc)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M34 250 C68 148, 126 95, 226 48" stroke="#e07a5f" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="78" cy="104" r="6" fill="#2f6fed" stroke="#ffffff" stroke-width="2"/>
+  </g>
+</svg>

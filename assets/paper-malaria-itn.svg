@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#f4f7f9"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M60 90H740M60 180H740M60 270H740M60 360H740"/>
+    <path d="M160 50V400M320 50V400M480 50V400M640 50V400"/>
+  </g>
+  <!-- Protective bed-net canopy motif -->
+  <g transform="translate(82, 82)">
+    <rect width="260" height="286" rx="18" fill="#1e3346"/>
+    <path d="M130 46 L216 116 V228 H44 V116 L130 46 Z" fill="#284760" stroke="#7dd3c7" stroke-width="2.5"/>
+    <g stroke="#7dd3c7" stroke-opacity="0.35" stroke-width="1.2">
+      <path d="M88 82 L64 228 M130 46 V228 M172 82 L196 228"/>
+      <path d="M44 138 H216 M44 176 H216 M44 206 H216"/>
+    </g>
+    <circle cx="130" cy="46" r="8" fill="#e6a23c"/>
+    <circle cx="130" cy="176" r="24" fill="#e6a23c" fill-opacity="0.9"/>
+  </g>
+  <!-- Gradient-boosted trees & feature importance panel -->
+  <g transform="translate(376, 72)">
+    <rect width="348" height="306" rx="14" fill="#ffffff" stroke="#d5e0e8" stroke-width="1.5"/>
+    <!-- Tree ensemble top -->
+    <g stroke="#64748b" stroke-width="2">
+      <path d="M174 52 L116 98 M174 52 L232 98 M116 98 L86 140 M116 98 L146 140 M232 98 L202 140 M232 98 L262 140"/>
+    </g>
+    <circle cx="174" cy="52" r="10" fill="#1e3346"/>
+    <circle cx="116" cy="98" r="9" fill="#2b8a88"/>
+    <circle cx="232" cy="98" r="9" fill="#2b8a88"/>
+    <circle cx="86" cy="140" r="7" fill="#e6a23c"/>
+    <circle cx="146" cy="140" r="7" fill="#2f6fed"/>
+    <circle cx="202" cy="140" r="7" fill="#2f6fed"/>
+    <circle cx="262" cy="140" r="7" fill="#e6a23c"/>
+    <!-- Feature importance bars bottom -->
+    <rect x="42" y="184" width="260" height="16" rx="8" fill="#2b8a88"/>
+    <rect x="42" y="214" width="212" height="16" rx="8" fill="#1e3346"/>
+    <rect x="42" y="244" width="166" height="16" rx="8" fill="#e6a23c"/>
+    <rect x="42" y="274" width="118" height="16" rx="8" fill="#2f6fed"/>
+  </g>
+</svg>

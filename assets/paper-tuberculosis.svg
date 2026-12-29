@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5f7fa"/>
+      <stop offset="1" stop-color="#edf2f7"/>
+    </linearGradient>
+    <linearGradient id="band" x1="430" y1="150" x2="730" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f6fed" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#2b8a88" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <g stroke="#d9e2ec" stroke-width="1">
+    <path d="M80 90H740M80 155H740M80 220H740M80 285H740M80 350H740"/>
+    <path d="M160 60V380M290 60V380M420 60V380M550 60V380M680 60V380"/>
+  </g>
+  <!-- Stylized respiratory / neural motif on left -->
+  <g transform="translate(88, 115)">
+    <rect width="168" height="220" rx="18" fill="#1e3346"/>
+    <circle cx="84" cy="110" r="56" fill="#284760" stroke="#4f83a8" stroke-width="1.5"/>
+    <path d="M84 58V105M84 82C65 82 52 96 52 118C52 140 66 154 78 154M84 82C103 82 116 96 116 118C116 140 102 154 90 154" stroke="#9ec5e8" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="84" cy="56" r="6" fill="#e6a23c"/>
+    <circle cx="54" cy="120" r="5" fill="#4fd1c5"/>
+    <circle cx="114" cy="120" r="5" fill="#4fd1c5"/>
+    <circle cx="76" cy="154" r="4.5" fill="#63b3ed"/>
+    <circle cx="92" cy="154" r="4.5" fill="#63b3ed"/>
+  </g>
+  <!-- SDG target threshold -->
+  <line x1="290" y1="315" x2="730" y2="315" stroke="#2b8a88" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="730" cy="315" r="5" fill="#2b8a88"/>
+  <!-- Deep-learning forecast confidence band -->
+  <path d="M510 198 C575 215, 645 250, 725 274 L725 326 C645 304, 575 268, 510 222 Z" fill="url(#band)"/>
+  <!-- Historical GBD series 1990-2021 -->
+  <path d="M295 112 L338 124 L382 142 L426 154 L470 182 L510 210" stroke="#1e3346" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#1e3346">
+    <circle cx="295" cy="112" r="5.5"/><circle cx="338" cy="124" r="5.5"/><circle cx="382" cy="142" r="5.5"/>
+    <circle cx="426" cy="154" r="5.5"/><circle cx="470" cy="182" r="5.5"/><circle cx="510" cy="210" r="6.5"/>
+  </g>
+  <!-- Forecast trajectory -->
+  <path d="M510 210 C575 242, 645 278, 725 300" stroke="#2f6fed" stroke-width="4.5" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <circle cx="620" cy="264" r="5.5" fill="#2f6fed"/>
+  <circle cx="725" cy="300" r="7" fill="#2f6fed" stroke="#ffffff" stroke-width="2.5"/>
+  <!-- Forecast divider -->
+  <line x1="510" y1="75" x2="510" y2="365" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>
